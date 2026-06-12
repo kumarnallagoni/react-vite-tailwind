@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #305CDE;
+    --color-secondary: #28282B;
+    --color-light-grey: #787878;
+    --color-claim: #fff3b0;
+    --color-claim-dark: #ffe566;
+    --color-page: #e8e8e8;
+    --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-page font-sans text-gray-900 antialiased;
+    }
+}
+
+@layer components {
+    .policy-link {
+        @apply inline-flex items-center gap-1.5 text-light-grey underline underline-offset-2 hover:text-light-grey rounded-sm;
+    }
+}
